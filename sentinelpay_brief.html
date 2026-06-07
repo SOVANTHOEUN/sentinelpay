@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SentinelPay — Project Brief</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --surface: #161b22;
+    --surface-2: #1c2430;
+    --border: #2a3441;
+    --text: #e6edf3;
+    --muted: #8b97a6;
+    --faint: #5f6b7a;
+    --green: #3fb950;
+    --green-dim: #1f6f3c;
+    --teal: #2dd4bf;
+    --amber: #d29922;
+    --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    line-height: 1.6;
+    padding: 20px 16px 60px;
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .hero {
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--green);
+    background: var(--surface);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin-bottom: 28px;
+  }
+  .eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--green);
+    margin-bottom: 8px;
+  }
+  .hero h1 { font-size: 23px; font-weight: 600; line-height: 1.25; margin-bottom: 10px; }
+  .hero p { font-size: 15px; color: var(--muted); }
+  .section-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--faint);
+    margin: 30px 0 12px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+  }
+  .signal { display: flex; gap: 12px; margin-bottom: 14px; }
+  .signal:last-child { margin-bottom: 0; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); margin-top: 9px; flex-shrink: 0; }
+  .signal-text { font-size: 14.5px; color: var(--muted); }
+  .signal-text b { color: var(--text); font-weight: 600; }
+  .hardpart-label { font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--teal); margin-bottom: 4px; }
+  .hardpart-body { font-size: 14.5px; color: var(--muted); margin-bottom: 16px; }
+  .hardpart-body:last-child { margin-bottom: 0; }
+  .divider { border: none; border-top: 1px solid var(--border); margin: 16px 0; }
+  .phases { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 600px) { .phases { grid-template-columns: repeat(3, 1fr); } }
+  .phase {
+    background: var(--surface-2);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .phase-label { font-size: 11px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--amber); margin-bottom: 7px; }
+  .phase-text { font-size: 13.5px; color: var(--muted); }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+  .badge {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    padding: 5px 11px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--muted);
+  }
+  .badge.new { border-color: var(--green-dim); color: var(--green); }
+  .take {
+    background: linear-gradient(180deg, var(--surface), var(--surface-2));
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-top: 28px;
+  }
+  .take h3 { font-size: 14px; font-weight: 600; color: var(--teal); margin-bottom: 8px; }
+  .take p { font-size: 14.5px; color: var(--muted); }
+  .footer { margin-top: 32px; font-size: 13px; color: var(--faint); text-align: center; }
+</style>
+</head>
+<body>
+
+  <div class="hero">
+    <div class="eyebrow">Bold project · Backend + AI</div>
+    <h1>SentinelPay</h1>
+    <p>An AI-powered transaction risk engine for Southeast Asian fintech. Scores every payment in real time for fraud risk using AI embeddings plus a rule-based velocity engine. Plugs into QR/e-wallet flows like ABA Pay, Wing, or TrueMoney via a clean REST + event interface.</p>
+  </div>
+
+  <div class="section-label">Why this, why now</div>
+  <div class="card">
+    <div class="signal">
+      <div class="dot"></div>
+      <div class="signal-text">Cambodia's e-wallet volume hit <b>~1 billion transactions worth ~$272.8 billion</b>, growing ~11.78% CAGR through 2028 — and local AI fraud infrastructure is nowhere near that scale.</div>
+    </div>
+    <div class="signal">
+      <div class="dot"></div>
+      <div class="signal-text">The real-time Spring Boot + Kafka + vector-embedding fraud pattern is <b>proven and documented in 2025</b>. The pattern works — no one has pointed it at the Cambodian fintech stack.</div>
+    </div>
+    <div class="signal">
+      <div class="dot"></div>
+      <div class="signal-text">AI embeddings for scoring use the <b>same skills as RAG</b> — pgvector, similarity, Spring AI. Learn once, apply across multiple projects.</div>
+    </div>
+  </div>
+
+  <div class="section-label">The interesting hard parts</div>
+  <div class="card">
+    <div class="hardpart-label">1 · Velocity engine</div>
+    <div class="hardpart-body">Detect "3 payments from different merchants in 90 seconds, same account" — stateful windowing with Redis or Kafka Streams. A real systems-design challenge interviewers love.</div>
+    <hr class="divider">
+    <div class="hardpart-label">2 · AI scoring via embeddings</div>
+    <div class="hardpart-body">Represent each transaction as a vector (amount, merchant category, time-of-day, location delta, past behavior) and compare against fraud/clean clusters in pgvector using <b style="color:var(--text)">dot product</b> — so anomaly magnitude is preserved, not normalized away.</div>
+    <hr class="divider">
+    <div class="hardpart-label">3 · Explainability</div>
+    <div class="hardpart-body">A 0.87 risk score means nothing to a bank. Spring AI + a prompt template turns the score into plain language: "unusual merchant, 3rd transaction in 4 min, outside normal hours." That feature is what makes it hireable.</div>
+  </div>
+
+  <div class="section-label">Build plan</div>
+  <div class="phases">
+    <div class="phase">
+      <div class="phase-label">Weekend 1–2</div>
+      <div class="phase-text">Core scoring service. POST /transactions/score → risk_score + reason. Rules only (velocity, amount, time window). PostgreSQL + Redis. Docker Compose.</div>
+    </div>
+    <div class="phase">
+      <div class="phase-label">Weekend 3–4</div>
+      <div class="phase-text">Add AI layer: embed transactions, compare in pgvector, wire Spring AI for explanations. Add Kafka topic. Push to GitHub with strong README.</div>
+    </div>
+    <div class="phase">
+      <div class="phase-label">Headroom</div>
+      <div class="phase-text">Multi-tenant API (per-fintech risk profiles). Admin dashboard for flagged transactions. Could become a real B2B product.</div>
+    </div>
+  </div>
+
+  <div class="section-label">Stack — all yours already, except one</div>
+  <div class="card">
+    <div class="badges">
+      <span class="badge">Spring Boot 3</span>
+      <span class="badge new">Spring AI ◆ new</span>
+      <span class="badge">Apache Kafka</span>
+      <span class="badge">PostgreSQL + pgvector</span>
+      <span class="badge">Redis</span>
+      <span class="badge">Resilience4j</span>
+      <span class="badge">Docker</span>
+      <span class="badge">Jenkins</span>
+      <span class="badge">Liquibase</span>
+      <span class="badge">Testcontainers</span>
+    </div>
+  </div>
+
+  <div class="take">
+    <h3>The play</h3>
+    <p>Build SentinelPay first (≈8 weeks). Later, add a second AI project for the unique Cambodia-language angle. Two AI-powered Spring Boot projects on GitHub, both with a Southeast Asia fintech story — a negotiation position almost no local candidate in Phnom Penh can match.</p>
+  </div>
+
+  <div class="footer">SentinelPay project brief · keep this for reference on any device</div>
+
+</body>
+</html>
