@@ -1,0 +1,4 @@
+rootProject.name = 'sentinelpay'
+include 'common'
+include 'transaction-service'
+include 'scoring-service'

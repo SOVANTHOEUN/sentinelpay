@@ -1,0 +1,50 @@
+### Gradle ###
+.gradle/
+build/
+
+### Maven (project migrated to Gradle — these are stale leftovers) ###
+target/
+pom.xml
+
+### IDE ###
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+*.eclipse
+*.swp
+*.swo
+
+### OS ###
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+### Logs ###
+*.log
+logs/
+spring-shell.log
+
+### Secrets and local environment ###
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.yaml
+*.p12
+*.jks
+*.keystore
+
+### Claude Code — session data and personal memory (not project config) ###
+### If you add project-level hooks in .claude/settings.json, remove this line ###
+.claude/
+
+### Machine-specific Gradle overrides ###
+### Put org.gradle.java.home in ~/.gradle/gradle.properties, not here ###
+gradle-local.properties

@@ -1,0 +1,50 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: scoring-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/sentinelpay
+    username: sentinelpay
+    password: sentinelpay
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.xml
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: scoring-group
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: "com.sentinelpay.common.event"
+        spring.json.value.default.type: com.sentinelpay.common.event.TransactionEvent
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+      properties:
+        spring.json.add.type.headers: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+sentinelpay:
+  kafka:
+    topics:
+      transactions-incoming: transactions.incoming
+      transactions-scored: transactions.scored
+  scoring:
+    rule-weight: 1.0   # change to 0.6 when AI layer is wired (weekend 3-4)
+    ai-weight: 0.0     # change to 0.4 when AI layer is wired
