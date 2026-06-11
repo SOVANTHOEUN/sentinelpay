@@ -1,11 +1,11 @@
 server:
-  port: 8082
+  port: 8085
 
 spring:
   application:
     name: scoring-service
   datasource:
-    url: jdbc:postgresql://localhost:5432/sentinelpay
+    url: jdbc:postgresql://localhost:5433/sentinelpay
     username: sentinelpay
     password: sentinelpay
   jpa:
@@ -39,6 +39,10 @@ management:
     web:
       exposure:
         include: health,info
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
 
 sentinelpay:
   kafka:

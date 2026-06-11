@@ -1,0 +1,218 @@
+/* ============================================================
+   SentinelPay — Swagger UI Dark Theme (GitHub-inspired)
+   ============================================================ */
+
+body {
+    background: #0d1117;
+}
+
+/* ── Top bar ──────────────────────────────────────────────── */
+.swagger-ui .topbar {
+    background-color: #161b22;
+    border-bottom: 1px solid #30363d;
+}
+
+/* ── Info block ───────────────────────────────────────────── */
+.swagger-ui .information-container {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+.swagger-ui .info .title,
+.swagger-ui .info hgroup.main a {
+    color: #c9d1d9;
+}
+
+.swagger-ui .info p,
+.swagger-ui .info li,
+.swagger-ui .info a {
+    color: #8b949e;
+}
+
+/* ── Operation tags ───────────────────────────────────────── */
+.swagger-ui .opblock-tag,
+.swagger-ui .opblock-tag small {
+    color: #c9d1d9;
+    border-bottom: 1px solid #30363d;
+}
+
+/* ── Operation blocks ─────────────────────────────────────── */
+.swagger-ui .opblock {
+    background: #161b22;
+    border-radius: 6px;
+    border-color: #30363d;
+    margin-bottom: 8px;
+    box-shadow: none;
+}
+
+.swagger-ui .opblock .opblock-summary-description {
+    color: #8b949e;
+}
+
+.swagger-ui .opblock .opblock-summary-path,
+.swagger-ui .opblock .opblock-summary-path__deprecated {
+    color: #c9d1d9;
+}
+
+/* POST */
+.swagger-ui .opblock.opblock-post {
+    background: rgba(73, 204, 144, 0.08);
+    border-color: #49cc90;
+}
+.swagger-ui .opblock.opblock-post .opblock-summary-method { background: #49cc90; }
+
+/* GET */
+.swagger-ui .opblock.opblock-get {
+    background: rgba(97, 175, 254, 0.08);
+    border-color: #61affe;
+}
+.swagger-ui .opblock.opblock-get .opblock-summary-method { background: #61affe; }
+
+/* PUT */
+.swagger-ui .opblock.opblock-put {
+    background: rgba(252, 161, 48, 0.08);
+    border-color: #fca130;
+}
+.swagger-ui .opblock.opblock-put .opblock-summary-method { background: #fca130; }
+
+/* DELETE */
+.swagger-ui .opblock.opblock-delete {
+    background: rgba(249, 62, 62, 0.08);
+    border-color: #f93e3e;
+}
+.swagger-ui .opblock.opblock-delete .opblock-summary-method { background: #f93e3e; }
+
+/* ── Expanded operation body ──────────────────────────────── */
+.swagger-ui .opblock .opblock-body,
+.swagger-ui .opblock-body pre.microlight {
+    background: #0d1117;
+}
+
+.swagger-ui .opblock-description-wrapper p,
+.swagger-ui .opblock-section-header h4,
+.swagger-ui .opblock-section-header label {
+    color: #8b949e;
+}
+
+/* ── Parameters table ─────────────────────────────────────── */
+.swagger-ui table thead tr th,
+.swagger-ui table thead tr td {
+    color: #8b949e;
+    border-bottom: 1px solid #30363d;
+}
+
+.swagger-ui table tbody tr td {
+    color: #c9d1d9;
+    border-bottom: 1px solid #21262d;
+}
+
+.swagger-ui .parameter__name { color: #c9d1d9; }
+.swagger-ui .parameter__type { color: #79c0ff; }
+.swagger-ui .parameter__in   { color: #8b949e; }
+
+/* ── Inputs ───────────────────────────────────────────────── */
+.swagger-ui input[type=text],
+.swagger-ui input[type=password],
+.swagger-ui input[type=email],
+.swagger-ui input[type=file],
+.swagger-ui textarea,
+.swagger-ui select {
+    background: #0d1117;
+    color: #c9d1d9;
+    border: 1px solid #30363d;
+    border-radius: 4px;
+}
+
+.swagger-ui input[type=text]:focus,
+.swagger-ui textarea:focus {
+    border-color: #1f6feb;
+    outline: none;
+}
+
+/* ── Buttons ──────────────────────────────────────────────── */
+.swagger-ui .btn {
+    color: #c9d1d9;
+    border-color: #30363d;
+    background: transparent;
+}
+
+.swagger-ui .btn:hover { background: #21262d; }
+
+.swagger-ui .btn.execute {
+    background: #1f6feb;
+    border-color: #1f6feb;
+    color: #fff;
+}
+
+.swagger-ui .btn.execute:hover { background: #388bfd; }
+
+.swagger-ui .btn.cancel {
+    border-color: #f85149;
+    color: #f85149;
+}
+
+.swagger-ui .btn.authorize {
+    border-color: #3fb950;
+    color: #3fb950;
+}
+
+/* ── Response section ─────────────────────────────────────── */
+.swagger-ui .responses-wrapper,
+.swagger-ui .response-controls {
+    background: #0d1117;
+}
+
+.swagger-ui .response-col_status  { color: #3fb950; }
+.swagger-ui .response-col_description { color: #8b949e; }
+
+.swagger-ui .highlight-code {
+    background: #161b22;
+    border-radius: 4px;
+}
+
+.swagger-ui .microlight {
+    color: #c9d1d9;
+    background: #161b22;
+}
+
+/* ── Models / Schemas ─────────────────────────────────────── */
+.swagger-ui section.models {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+}
+
+.swagger-ui section.models h4,
+.swagger-ui .model-title,
+.swagger-ui .model-box {
+    color: #c9d1d9;
+}
+
+.swagger-ui .model {
+    color: #8b949e;
+}
+
+.swagger-ui .model-toggle:after {
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10'%3E%3Cpath fill='%23c9d1d9' d='M0 0l10 5-10 5z'/%3E%3C/svg%3E") center no-repeat;
+}
+
+/* ── Wrapper / general backgrounds ───────────────────────── */
+.swagger-ui,
+.swagger-ui .wrapper,
+.swagger-ui .scheme-container {
+    background: #0d1117;
+}
+
+.swagger-ui .scheme-container {
+    box-shadow: none;
+    border-bottom: 1px solid #30363d;
+}
+
+/* ── Scrollbar ────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 7px; height: 7px; }
+::-webkit-scrollbar-track { background: #0d1117; }
+::-webkit-scrollbar-thumb { background: #30363d; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #8b949e; }
